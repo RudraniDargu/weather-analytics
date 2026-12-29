@@ -1,0 +1,7 @@
+city,avg_max_c,avg_min_c,total_rain_mm,rainy_days
+Kolkata,30.9,22.8,2185.0,155
+Mumbai,32.3,24.9,1972.0,100
+Chennai,32.9,25.9,946.0,90
+Delhi,30.7,20.8,911.0,70
+Pune,32.2,21.4,752.0,61
+Bengaluru,29.6,19.6,744.0,91
